@@ -1,0 +1,51 @@
+# Editor and local configuration
+.idea/
+.vscode/
+frontend/.claude/
+.env
+.env.*
+!.env.example
+**/*.local
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Frontend: dependencies, framework cache, generated output, and tests
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/.vite/
+frontend/build/
+frontend/dist/
+frontend/coverage/
+frontend/*.tsbuildinfo
+
+# Rust backend: build output and compiler artefacts
+backend/target/
+backend/**/*.rs.bk
+backend/**/*.pdb
+backend/**/*.dSYM/
+
+# Renderer runtime data and generated media
+backend/tmp/
+backend/temp/
+backend/uploads/
+backend/output/
+backend/outputs/
+backend/renders/
+backend/**/*.log
+backend/**/*.pid
+backend/**/*.tmp
+backend/**/*.mp4
+backend/**/*.mov
+backend/**/*.webm
+backend/**/*.avi
+backend/**/*.mkv
+
+# Downloaded ffmpeg/x264 sources (see ffmpeg/build.ps1)
+ffmpeg/src/
+
+# Example skins are other people's work: kept locally for the website only
+frontend/static/skins/
