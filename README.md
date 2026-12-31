@@ -75,6 +75,7 @@ See [backend/README.md](backend/README.md) (Korean). The renderer is written in 
 - [ ] Combo bursts, warning arrows and combo-break color
 - [ ] Flashlight mod
 - [ ] More testing with real 10K+ replays
+- [ ] Rewrite with completely human written code
 
 ## Contributing
 
